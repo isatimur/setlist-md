@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "setlist-md",
+  "displayName": "Setlist",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into stage-ready setlists you can read from across the stage. Stage, pocket and crew sheets with five themes. Install: /plugin marketplace add isatimur/setlist-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/setlist-md/",
+  "repository": "https://github.com/isatimur/setlist-md",
+  "license": "MIT",
+  "keywords": ["setlist", "music", "live", "print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

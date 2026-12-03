@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setlist · Turn a short JSON file into stage-ready setlists you can read from across the stage.</title>
+<meta name="description" content="Turn a short JSON file into stage-ready setlists you can read from across the stage. An open-source agent skill and zero-dependency Node CLI for bands, DJs and choirs.">
+<link rel="canonical" href="https://isatimur.github.io/setlist-md/">
+<meta name="theme-color" content="#0d0c0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Setlist">
+<meta property="og:description" content="Turn a short JSON file into stage-ready setlists you can read from across the stage.">
+<meta property="og:url" content="https://isatimur.github.io/setlist-md/">
+<meta property="og:image" content="https://isatimur.github.io/setlist-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Setlist: stage-ready setlists with huge song titles, shown on a gaffer-tape sheet and a neon DJ sheet.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="setlist-md home"><span class="led" aria-hidden="true"></span>setlist-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#modes">Sheets</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/setlist-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="rec" aria-hidden="true"></span>Setlist · open-source agent skill</p>
+        <h1>Turn a short JSON file into stage-ready setlists you can read from across the stage.</h1>
+        <p class="lede">Tell your coding agent the songs. It writes a small JSON file and prints a sheet with titles so big you can read them in the dark. Bands, DJs, choirs, wedding bands.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/setlist-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/setlist-md render gig.json</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet s-jazz" href="examples/jazz-trio-jazz.html"><img src="shots/jazz.jpg" width="1588" height="2246" alt="A jazz club setlist: midnight blue page, brass frame, italic serif song titles with key and tempo under each"></a>
+        <a class="sheet s-neon" href="examples/dj-set-neon.html"><img src="shots/neon.jpg" width="2246" height="1588" alt="A DJ setlist in neon: wide white song titles with magenta keys and large cyan BPM numbers, and a tempo line along the bottom"></a>
+        <a class="sheet s-gaffer" href="examples/indie-club-gaffer.html"><img src="shots/gaffer.jpg" width="1588" height="2246" alt="An indie band setlist: black torn tape header, huge condensed song titles, red marker numbers and segue arrows"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="At a glance">
+    <div class="wrap">
+      <ul class="ticks">
+        <li>3 sheets</li>
+        <li>5 themes</li>
+        <li>A4 and Letter</li>
+        <li>Portrait and landscape</li>
+        <li>Running time, added up</li>
+        <li>No dependencies</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="modes" aria-labelledby="modes-title">
+    <div class="wrap">
+      <p class="kicker">One file, three sheets</p>
+      <h2 id="modes-title">Print the right sheet for each person.</h2>
+      <div class="modes">
+        <figure class="mode">
+          <a href="examples/indie-club-gaffer.html"><img src="shots/gaffer.jpg" width="1588" height="2246" loading="lazy" alt="Stage sheet: eight song titles in huge condensed type, each with its key and tempo, and an arrow where two songs run together"></a>
+          <figcaption>
+            <h3><span>01</span> Stage</h3>
+            <p>One page per set. The titles grow until the page is full. Key, tempo, capo and tuning sit beside each song. An arrow shows a segue. The encore comes after a clear break.</p>
+          </figcaption>
+        </figure>
+        <figure class="mode">
+          <a href="examples/indie-club-gaffer-pocket.html"><img src="shots/mode-pocket.jpg" width="1588" height="2246" loading="lazy" alt="Pocket sheet: four small dashed cut-out strips, two sets repeated twice, each with a short song list"></a>
+          <figcaption>
+            <h3><span>02</span> Pocket</h3>
+            <p>Small strips to cut out and tape to a mic stand or a keyboard. Repeat them for every player with one number.</p>
+          </figcaption>
+        </figure>
+        <figure class="mode">
+          <a href="examples/indie-club-gaffer-crew.html"><img src="shots/mode-crew.jpg" width="1588" height="2246" loading="lazy" alt="Crew sheet: a table of songs with key, tempo, time, gear changes and light cues"></a>
+          <figcaption>
+            <h3><span>03</span> Crew</h3>
+            <p>A table for sound and lights. Each song shows its length, instrument changes and cues. Set times are added up for you.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="band" aria-labelledby="how-title">
+    <div class="wrap how">
+      <div>
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">Three steps. No design work.</h2>
+        <ol class="steps">
+          <li><b>Tell your agent.</b> Give it the songs, the keys and the lengths. It asks only for what is missing.</li>
+          <li><b>It writes a JSON file.</b> The file is short and plain. You can edit it by hand later.</li>
+          <li><b>Print the sheet.</b> It shows three themes for you to pick, then makes one HTML file. Print it, or save it as PDF.</li>
+        </ol>
+        <blockquote class="ask">“Make a setlist for Friday at The Lantern Room. Two sets, twenty minutes apart. Here are the songs.”</blockquote>
+      </div>
+      <pre class="json" aria-label="A short setlist JSON file"><code>{
+  "artist": "The Marlow Static",
+  "title": "Club night",
+  "theme": "gaffer",
+  "sets": [
+    {
+      "name": "Set 1",
+      "break": 20,
+      "songs": [
+        { "title": "Paper Lanterns",
+          "key": "E", "bpm": 142,
+          "length": "3:20", "segue": true },
+        { "title": "Static Weather",
+          "key": "A", "bpm": 128,
+          "length": "3:05" }
+      ]
+    },
+    { "encore": true,
+      "songs": ["One More for the Road"] }
+  ]
+}</code></pre>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Five themes</p>
+      <h2 id="themes-title">Each one has its own type and its own mood.</h2>
+      <p class="section-lede">Every image here is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure class="t-portrait">
+          <a href="examples/indie-club-gaffer.html"><img src="shots/gaffer.jpg" width="1588" height="2246" loading="lazy" alt="Gaffer tape theme: black torn tape header, heavy condensed titles in capitals, red marker numbers"></a>
+          <figcaption><b>gaffer</b> Gaffer-tape punk. Photocopy paper, marker scrawl, built for a dark club.</figcaption>
+        </figure>
+        <figure class="t-portrait">
+          <a href="examples/jazz-trio-jazz.html"><img src="shots/jazz.jpg" width="1588" height="2246" loading="lazy" alt="Jazz theme: midnight blue page with a brass double frame and centred italic serif titles"></a>
+          <figcaption><b>jazz</b> Midnight blue, brass rules and an italic serif. Calm in a dim room.</figcaption>
+        </figure>
+        <figure class="t-portrait">
+          <a href="examples/wedding-band-folk.html"><img src="shots/folk.jpg" width="1632" height="2112" loading="lazy" alt="Folk theme: wheat paper with a pine green double frame, soft heavy serif titles and plum handwriting"></a>
+          <figcaption><b>folk</b> Wheat paper, pine ink and plum handwriting. Warm and hand-lettered.</figcaption>
+        </figure>
+        <figure class="t-land">
+          <a href="examples/choir-concert-festival.html"><img src="shots/festival.jpg" width="2246" height="1588" loading="lazy" alt="Festival theme: black and white with hazard yellow, very heavy condensed titles in black boxes"></a>
+          <figcaption><b>festival</b> Black, white and one hazard yellow. Readable in full sun.</figcaption>
+        </figure>
+        <figure class="t-land">
+          <a href="examples/dj-set-neon.html"><img src="shots/neon.jpg" width="2246" height="1588" loading="lazy" alt="Neon theme: near-black page with magenta and cyan glow, large BPM numbers and a tempo line"></a>
+          <figcaption><b>neon</b> A DJ booth at 2 a.m. Big tempo numbers and a line that shows the flow of the night.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="kicker">Fictional gigs</p>
+      <h2 id="examples-title">Five examples to open.</h2>
+      <ul class="examples">
+        <li><a href="examples/indie-club-gaffer.html"><b>Indie club gig</b><span>Two sets, an encore and a 20 minute break. Keys, tempos and capos.</span></a></li>
+        <li><a href="examples/wedding-band-folk.html"><b>Wedding band</b><span>Four short sets: dinner, first dance, dancefloor, late night.</span></a></li>
+        <li><a href="examples/jazz-trio-jazz.html"><b>Jazz trio</b><span>Long tunes, notes for each player and a quiet encore.</span></a></li>
+        <li><a href="examples/dj-set-neon.html"><b>DJ set</b><span>Camelot keys and a BPM flow, landscape.</span></a></li>
+        <li><a href="examples/choir-concert-festival.html"><b>Choir concert</b><span>Large titles for the conductor, one in Cyrillic.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Add it to your agent in one line.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/setlist-md
+/plugin install setlist-md@setlist-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/setlist-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/setlist-md render gig.json --out gig.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="led" aria-hidden="true"></span>setlist-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/setlist-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/setlist-md/main/schema/setlist-md.schema.json",
+  "artist": "Harbour Voices Community Choir",
+  "title": "Winter concert",
+  "venue": "St Edda's Church Hall",
+  "date": "Sun 13 December",
+  "theme": "festival",
+  "paper": "a4",
+  "orientation": "landscape",
+  "sets": [
+    {
+      "name": "Part one",
+      "break": 20,
+      "songs": [
+        { "title": "Winter Lantern Carol", "key": "D", "length": "3:20", "note": "Sopranos lead the first verse" },
+        { "title": "Salt and Snow", "key": "Am", "length": "4:05", "note": "Soloist: Ana" },
+        { "title": "Зимний вечер", "key": "Gm", "length": "3:40", "note": "A cappella. Pitch from the piano." },
+        { "title": "Evensong for the Fishermen", "key": "F", "length": "4:30", "segue": true },
+        { "title": "The Bells Across the Water", "key": "C", "length": "3:15" }
+      ]
+    },
+    {
+      "name": "Part two",
+      "songs": [
+        { "title": "Gather the Lamps", "key": "Bb", "length": "3:30" },
+        { "title": "Cold Hands, Warm Voices", "key": "E", "length": "3:50", "note": "Tenors and basses enter on the second bar" },
+        { "title": "Sleep, Little Harbour", "key": "G", "length": "4:10", "segue": true },
+        { "title": "Songs for the Longest Night", "key": "D", "length": "5:00" }
+      ]
+    },
+    {
+      "encore": true,
+      "songs": [
+        { "title": "Sing It Once More", "key": "C", "length": "3:00", "note": "Audience joins on the chorus" }
+      ]
+    }
+  ]
+}

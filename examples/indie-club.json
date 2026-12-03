@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/setlist-md/main/schema/setlist-md.schema.json",
+  "artist": "The Marlow Static",
+  "title": "Club night",
+  "venue": "The Lantern Room",
+  "date": "Fri 12 June",
+  "theme": "gaffer",
+  "paper": "a4",
+  "orientation": "portrait",
+  "copies": 2,
+  "sets": [
+    {
+      "name": "Set 1",
+      "break": 20,
+      "songs": [
+        { "title": "Paper Lanterns", "key": "E", "bpm": 142, "length": "3:20", "segue": true, "note": "Count in on sticks" },
+        { "title": "Static Weather", "key": "A", "bpm": 128, "length": "3:05", "cue": "Strobe on the last chorus", "change": "Guitar 2 for this one" },
+        { "title": "Low Tide Radio", "key": "F#m", "bpm": 96, "length": "4:10", "capo": 2, "cue": "Blue wash, haze on" },
+        { "title": "Hand Me Down Sun", "key": "D", "bpm": 118, "length": "3:30" },
+        { "title": "Cheap Wine, Good Light", "key": "G", "bpm": 104, "length": "3:45", "change": "Swap to the acoustic", "tuning": "Drop D" },
+        { "title": "Northbound Sleeper", "key": "Cm", "bpm": 132, "length": "4:02", "segue": true },
+        { "title": "Glass Harbour", "key": "Eb", "bpm": 150, "length": "2:58" },
+        { "title": "Dial Tone Heart", "key": "B", "bpm": 160, "length": "2:40", "cue": "Lights full, then blackout" }
+      ]
+    },
+    {
+      "name": "Set 2",
+      "songs": [
+        { "title": "Sparks on Sundays", "key": "A", "bpm": 138, "length": "3:12", "segue": true },
+        { "title": "The Long Way Round the Lake", "key": "Em", "bpm": 90, "length": "5:15", "note": "Keys solo, then full band", "cue": "Slow fade to amber" },
+        { "title": "Afterglow Avenue", "key": "C", "bpm": 122, "length": "3:36" },
+        { "title": "Ghost of a Chance Meeting", "key": "Bm", "bpm": 112, "length": "3:50", "change": "Bass: back to the P-bass" },
+        { "title": "Rooftop Chorus", "key": "D", "bpm": 146, "length": "3:08" },
+        { "title": "Slow Burn Postcard", "key": "G", "bpm": 84, "length": "4:20", "capo": 3 },
+        { "title": "Thunder in the Wiring", "key": "E", "bpm": 164, "length": "2:55", "cue": "All lights up, confetti cannon" }
+      ]
+    },
+    {
+      "encore": true,
+      "songs": [
+        { "title": "One More for the Road", "key": "A", "bpm": 126, "length": "3:40", "note": "Crowd sings the last verse" }
+      ]
+    }
+  ]
+}

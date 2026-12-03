@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/setlist-md/main/schema/setlist-md.schema.json",
+  "artist": "DJ Halcyon Moth",
+  "title": "Warehouse night",
+  "venue": "Depot 9",
+  "date": "Sat 24 October",
+  "theme": "neon",
+  "paper": "a4",
+  "orientation": "landscape",
+  "sets": [
+    {
+      "name": "Warm-up",
+      "songs": [
+        { "title": "Slow Lights", "key": "8A", "bpm": 118, "length": "5:40", "segue": true },
+        { "title": "Tidal Pattern", "key": "9A", "bpm": 120, "length": "6:10", "segue": true },
+        { "title": "Copper Wire", "key": "9A", "bpm": 122, "length": "5:55" },
+        { "title": "Night Bus Home", "key": "10A", "bpm": 124, "length": "6:20", "segue": true },
+        { "title": "Soft Machinery", "key": "10A", "bpm": 125, "length": "5:30" }
+      ]
+    },
+    {
+      "name": "Peak time",
+      "break": 10,
+      "songs": [
+        { "title": "Hollow Frequency", "key": "11A", "bpm": 126, "length": "6:00", "segue": true },
+        { "title": "Strobe Garden", "key": "11A", "bpm": 128, "length": "5:45", "segue": true },
+        { "title": "Concrete Bloom", "key": "12A", "bpm": 130, "length": "6:15", "note": "Drop at 2:30" },
+        { "title": "Afterimage", "key": "12A", "bpm": 132, "length": "5:50", "segue": true },
+        { "title": "Red Line Rush", "key": "1A", "bpm": 134, "length": "5:20" },
+        { "title": "Signal Fire", "key": "1A", "bpm": 136, "length": "5:35", "note": "Big breakdown. Hold the crowd." }
+      ]
+    },
+    {
+      "name": "Come-down",
+      "songs": [
+        { "title": "Orbit Lullaby", "key": "2A", "bpm": 126, "length": "6:30", "segue": true },
+        { "title": "Quiet Neon", "key": "2A", "bpm": 122, "length": "6:00" },
+        { "title": "Sunrise Protocol", "key": "3A", "bpm": 118, "length": "7:10", "segue": true },
+        { "title": "Last Light, Depot 9", "key": "3A", "bpm": 112, "length": "6:40", "note": "Long fade. Lights up slowly." }
+      ]
+    }
+  ]
+}

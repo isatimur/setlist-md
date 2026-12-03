@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter concert</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&amp;family=Josefin+Sans:wght@300;400;600&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d5;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;padding:var(--pad,12mm);
+  font-size:calc(var(--hs,11) * 1pt);box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.2);--fs:30}
+.ph{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:6mm}
+.ph-l{min-width:0}
+.ph-r{flex:none;text-align:end}
+.ph h1,.ph h2{font:inherit;font-weight:inherit}
+.ph p{margin:0}
+.ph-time small{display:block}
+[data-fit-box]{flex:1 1 auto;min-height:0;overflow:hidden;font-size:calc(var(--fs) * 1pt)}
+.pf{flex:none;display:flex;align-items:center;justify-content:space-between;gap:6mm}
+.pf-t{flex:none;text-align:end}
+.pf-t b{font-weight:inherit}
+.flow{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:3mm}
+.flow svg{display:block;flex:1 1 auto;min-width:0;height:auto;max-height:13mm}
+.flow svg circle{fill:currentColor}
+.flow small{font-size:.7em;letter-spacing:.12em;text-transform:uppercase}
+.ar{display:block;flex:none;width:auto}
+.list{list-style:none;display:flex;flex-direction:column}
+.list>li{margin-block:auto}
+.song{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:.4em;align-items:center}
+.song .n{grid-column:1;grid-row:1}
+.song .t{grid-column:2;grid-row:1;min-width:0;line-height:1}
+.song .m{grid-column:3;grid-row:1;display:flex;gap:.6em;align-items:baseline;text-align:center}
+.song .sub{grid-column:2 / -1;grid-row:2;overflow-wrap:anywhere}
+.ct td,.strip li{overflow-wrap:anywhere}
+.ph p,.ph h1,.ph h2{overflow-wrap:anywhere}
+.m small{display:block;font-size:.3em;letter-spacing:.14em;text-transform:uppercase;line-height:1.3;opacity:.7}
+.m b{display:block;font-size:.5em;font-weight:inherit;line-height:1.1}
+.sg{display:flex;justify-content:center;height:.42em;line-height:0}
+.sg .ar{height:100%}
+.dv{display:flex;align-items:center;justify-content:center;gap:.6em;line-height:1}
+.dv em{font-style:normal}
+.page.any .t{overflow-wrap:anywhere}
+.ct{width:100%;border-collapse:collapse;font-family:var(--fb)}
+.ct th{text-align:start;font-size:.6em;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-bottom:.45mm solid var(--ink);padding:.35em .55em}
+.ct td{padding:.34em .55em;border-bottom:.2mm solid var(--hair);vertical-align:top;line-height:1.25}
+.ct .cn{width:2.2em;font-family:var(--fm);opacity:.65}
+.ct .cs{font-family:var(--ft);font-size:1.18em;line-height:1.1;width:34%}
+.ct .cs small{display:block;font-family:var(--fb);font-size:.62em;opacity:.75;margin-top:.15em}
+.ct .ck,.ct .cb,.ct .cl{font-family:var(--fm);white-space:nowrap;width:1%}
+.ct .cg,.ct .cq{font-size:.82em;width:22%}
+.ct .ar{display:inline-block;height:.8em;margin-inline-start:.4em;vertical-align:-.05em;color:var(--accent)}
+.ct tr.dv td{text-align:center;background:var(--ink);color:var(--paper);font-family:var(--fm);font-size:.72em;letter-spacing:.2em;text-transform:uppercase;padding:.4em}
+.ct tfoot td{font-family:var(--fm);border-bottom:0;border-top:.45mm solid var(--ink);padding-top:.5em}
+.pbox{display:flex;flex-wrap:wrap;align-content:flex-start;gap:5mm}
+.strip{flex:0 0 calc((100% - (var(--cols) - 1) * 5mm) / var(--cols));border:.35mm dashed var(--ink);padding:3.5mm 4mm 3mm;font-family:var(--fb)}
+.strip-h{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;margin-bottom:.5em;padding-bottom:.35em;border-bottom:.5mm solid var(--ink)}
+.strip-h h2{font-family:var(--ft);font-size:1em;font-weight:inherit;text-transform:uppercase;letter-spacing:.06em}
+.strip-h span{font-family:var(--fm);font-size:.78em;opacity:.8}
+.strip ol{list-style:none}
+.strip li{display:grid;grid-template-columns:1.5em minmax(0,1fr) auto;column-gap:.35em;align-items:baseline;padding:.22em 0;border-bottom:.2mm solid var(--hair)}
+.strip li:last-child{border-bottom:0}
+.strip .n{font-family:var(--fm);font-size:.78em;opacity:.65}
+.strip .t{font-family:var(--ft);font-size:1.1em;line-height:1.15}
+.strip .m{font-family:var(--fm);font-size:.78em;white-space:nowrap;text-align:end}
+.strip .ar{display:inline-block;height:.75em;margin-inline-start:.3em;vertical-align:-.05em;color:var(--accent)}
+.strip li.dv{display:flex;justify-content:center;font-family:var(--fm);font-size:.72em;letter-spacing:.18em;text-transform:uppercase;padding:.45em 0;border-bottom:0;color:var(--accent)}
+.pv{position:relative;flex:none;width:calc(var(--w) * var(--z));height:calc(var(--h) * var(--z))}
+.pv .page{transform:scale(var(--z));transform-origin:0 0;position:absolute;left:0;top:0}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{margin:0;padding:0;background:none}
+  body{display:block;min-height:0}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto;height:calc(var(--h) - .6mm)}
+}
+
+.theme-jazz{--ink:#efe3c4;--paper:#0d1322;--accent:#c9a45c;--hair:rgba(201,164,92,.3);--pad:17mm;
+  --ft:"Playfair Display","Bodoni 72",Georgia,"Noto Serif JP","Noto Naskh Arabic",serif;--fm:"Josefin Sans","Gill Sans","Century Gothic",sans-serif;--fb:"Josefin Sans","Gill Sans","Century Gothic",sans-serif;
+  background:radial-gradient(ellipse 80% 45% at 50% 0,#1d2a4d 0,#0d1322 70%);color:#efe3c4;font-family:var(--fm);
+  box-shadow:inset 0 0 0 5mm #0d1322,inset 0 0 0 5.45mm #c9a45c,inset 0 0 0 6.7mm #0d1322,inset 0 0 0 7mm #c9a45c,0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.25)}
+.theme-jazz .ph{flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:1.6mm;padding-bottom:4mm}
+.theme-jazz .ph-r{text-align:center}
+.theme-jazz .ph-act{font-family:var(--ft);font-style:italic;font-weight:800;font-size:3em;line-height:1;color:#f6ecd0}
+.theme-jazz .ph-show{font-size:.86em;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:#c9a45c;margin-top:.7em}
+.theme-jazz .ph-name{font-size:1.1em;font-weight:600;letter-spacing:.55em;text-transform:uppercase;color:#c9a45c;margin-top:.5em;padding-inline-start:.55em}
+.theme-jazz .ph-of{display:none}
+.theme-jazz .ph-time{font-size:.9em;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.theme-jazz .ph-time small{display:inline;opacity:.8}
+.theme-jazz .ph::after{content:"";display:block;width:100%;height:.3mm;margin-top:2mm;background:linear-gradient(90deg,transparent,#c9a45c 20%,#c9a45c 80%,transparent)}
+.theme-jazz .song{grid-template-columns:1.6em minmax(0,1fr) 1.6em}
+.theme-jazz .song .n{font-size:.26em;font-weight:600;color:#c9a45c;letter-spacing:.1em;align-self:center}
+.theme-jazz .song .t{font-family:var(--ft);font-weight:600;line-height:1.08;text-align:center;color:#f6ecd0}
+.theme-jazz .song .m{grid-column:2;grid-row:2;justify-content:center;gap:1.1em;margin-top:.12em}
+.theme-jazz .m small{display:none}
+.theme-jazz .m b{font-family:var(--fm);font-size:.27em;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#c9a45c}
+.theme-jazz .mk b{text-transform:none;letter-spacing:.12em;font-size:.31em;font-weight:600}
+.theme-jazz .mk b::before{content:"KEY  ";opacity:.65;font-size:.85em;letter-spacing:.24em;font-weight:400}
+.theme-jazz .mb b::after{content:"  BPM";opacity:.65}
+.theme-jazz .song .sub{grid-column:2;grid-row:3;text-align:center;font-size:.25em;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-top:.3em}
+.theme-jazz .sg{color:#c9a45c;height:.34em}
+.theme-jazz .sg .ar path{stroke-width:1.8}
+.theme-jazz .dv{color:#c9a45c;font-family:var(--fm);font-size:.28em;font-weight:600;letter-spacing:.7em;text-transform:uppercase;gap:1.2em}
+.theme-jazz .dv::before,.theme-jazz .dv::after{content:"";flex:1;height:.3mm;background:linear-gradient(90deg,transparent,#c9a45c)}
+.theme-jazz .dv::after{transform:scaleX(-1)}
+.theme-jazz .dv em{letter-spacing:.2em}
+.theme-jazz .pf{margin-top:3mm;padding-top:3mm;border-top:.3mm solid #c9a45c;font-size:.88em;letter-spacing:.16em;text-transform:uppercase;color:#c9a45c}
+.theme-jazz .flow{color:#c9a45c}
+.theme-jazz .pf-t b{color:#efe3c4}
+.theme-jazz .ct td{color:#efe3c4}
+.theme-jazz .ct tr.dv td{background:#c9a45c;color:#0d1322}
+.theme-jazz .strip-h{border-bottom-color:#c9a45c}
+
+</style>
+</head>
+<body>
+<section class="page theme-jazz mode-stage" style="--w:297mm;--h:210mm"><header class="ph"><div class="ph-l"><h1 class="ph-act" dir="auto">Harbour Voices Community Choir</h1><p class="ph-show" dir="auto">Winter concert · St Edda&#39;s Church Hall · Sun 13 December</p></div><div class="ph-r"><h2 class="ph-name" dir="auto">Part one</h2><span class="ph-of">1 / 2</span><p class="ph-time"><b>18:50</b> <small>playing time</small></p></div></header><ol class="list" data-fit-box data-min="14" data-max="110"><li class="song"><span class="n">1</span><span class="t" dir="auto">Winter Lantern Carol</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">D</b></span></span><span class="sub" dir="auto">Sopranos lead the first verse</span></li><li class="song"><span class="n">2</span><span class="t" dir="auto">Salt and Snow</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">Am</b></span></span><span class="sub" dir="auto">Soloist: Ana</span></li><li class="song"><span class="n">3</span><span class="t" dir="auto">Зимний вечер</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">Gm</b></span></span><span class="sub" dir="auto">A cappella. Pitch from the piano.</span></li><li class="song"><span class="n">4</span><span class="t" dir="auto">Evensong for the Fishermen</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">F</b></span></span></li><li class="sg" aria-label="Segue into the next song"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v17M4 12l8 9 8-9" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter"/></svg></li><li class="song"><span class="n">5</span><span class="t" dir="auto">The Bells Across the Water</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">C</b></span></span></li></ol><footer class="pf"><p class="pf-t"><span class="brk"><b>Break</b> 20 min</span></p></footer></section>
+<section class="page theme-jazz mode-stage" style="--w:297mm;--h:210mm"><header class="ph"><div class="ph-l"><h1 class="ph-act" dir="auto">Harbour Voices Community Choir</h1><p class="ph-show" dir="auto">Winter concert · St Edda&#39;s Church Hall · Sun 13 December</p></div><div class="ph-r"><h2 class="ph-name" dir="auto">Part two</h2><span class="ph-of">2 / 2</span><p class="ph-time"><b>19:30</b> <small>playing time</small></p></div></header><ol class="list" data-fit-box data-min="14" data-max="110"><li class="song"><span class="n">1</span><span class="t" dir="auto">Gather the Lamps</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">Bb</b></span></span></li><li class="song"><span class="n">2</span><span class="t" dir="auto">Cold Hands, Warm Voices</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">E</b></span></span><span class="sub" dir="auto">Tenors and basses enter on the second bar</span></li><li class="song"><span class="n">3</span><span class="t" dir="auto">Sleep, Little Harbour</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">G</b></span></span></li><li class="sg" aria-label="Segue into the next song"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v17M4 12l8 9 8-9" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter"/></svg></li><li class="song"><span class="n">4</span><span class="t" dir="auto">Songs for the Longest Night</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">D</b></span></span></li><li class="dv encore"><span dir="auto">Encore</span></li><li class="song"><span class="n">1</span><span class="t" dir="auto">Sing It Once More</span><span class="m"><span class="mk"><small>Key</small><b dir="auto">C</b></span></span><span class="sub" dir="auto">Audience joins on the chorus</span></li></ol><footer class="pf"><p class="pf-t"><span class="end">End of show · <b>38:20</b> · 58:20 with breaks</span></p></footer></section>
+<script>(function(){function ok(b){if(b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1)return false;var w=b.querySelectorAll('.t');for(var i=0;i<w.length;i++){if(w[i].scrollWidth>w[i].clientWidth+1)return false;}return true;}
+function best(p,b){var lo=+b.getAttribute('data-min'),hi=+b.getAttribute('data-max');function set(v){p.style.setProperty('--fs',String(v));}
+set(hi);if(ok(b))return hi;set(lo);if(!ok(b))return 0;for(var i=0;i<14;i++){var m=(lo+hi)/2;set(m);if(ok(b))lo=m;else hi=m;}set(lo);return lo;}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var b=p.querySelector('[data-fit-box]');if(!b)return;p.classList.remove('any');var v=best(p,b);if(!v){p.classList.add('any');v=best(p,b);}if(!v){bad++;p.style.setProperty('--fs',b.getAttribute('data-min'));}p.setAttribute('data-fs',String(Math.round(v*10)/10));});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

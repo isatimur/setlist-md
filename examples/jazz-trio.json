@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/setlist-md/main/schema/setlist-md.schema.json",
+  "artist": "The Quiet Hours Trio",
+  "title": "Late session",
+  "venue": "Blue Door Supper Club",
+  "date": "Thu 8 October",
+  "theme": "jazz",
+  "paper": "a4",
+  "orientation": "portrait",
+  "sets": [
+    {
+      "name": "First set",
+      "break": 25,
+      "songs": [
+        { "title": "Midnight Ledger", "key": "Bb", "bpm": 132, "length": "6:40", "note": "Bass solos first" },
+        { "title": "Rooftop Waltz", "key": "F", "bpm": 168, "length": "5:10", "note": "In 3/4" },
+        { "title": "Blue Hour, Slowly", "key": "Eb", "bpm": 58, "length": "7:20", "segue": true },
+        { "title": "Ink and Ivory", "key": "Dm", "bpm": 112, "length": "5:35" },
+        { "title": "The Cat Who Knew the Changes", "key": "G", "bpm": 150, "length": "6:05", "note": "Trade fours with drums" },
+        { "title": "Last Tram to Nowhere", "key": "C", "bpm": 96, "length": "5:50" }
+      ]
+    },
+    {
+      "name": "Second set",
+      "songs": [
+        { "title": "Velvet Rope", "key": "Ab", "bpm": 120, "length": "5:55" },
+        { "title": "A Quiet Hour in June", "key": "Bb", "bpm": 64, "length": "6:30", "note": "Piano intro, free time" },
+        { "title": "Smoke Signals", "key": "Cm", "bpm": 142, "length": "4:50", "segue": true },
+        { "title": "Cufflinks", "key": "F", "bpm": 180, "length": "4:15", "note": "Fast. Head twice." },
+        { "title": "Streetlight Lullaby", "key": "Gb", "bpm": 52, "length": "6:00" }
+      ]
+    },
+    {
+      "encore": true,
+      "songs": [
+        { "title": "Closing Time, Gently", "key": "C", "bpm": 72, "length": "4:30" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/setlist-md/main/schema/setlist-md.schema.json",
+  "artist": "Honey & Brass",
+  "title": "Wedding of Ines and Tomas",
+  "venue": "Wren Hall",
+  "date": "Sat 19 September",
+  "theme": "folk",
+  "paper": "letter",
+  "orientation": "portrait",
+  "sets": [
+    {
+      "name": "Dinner",
+      "break": 30,
+      "songs": [
+        { "title": "Morning Glory Waltz", "key": "G", "bpm": 92, "length": "3:30", "note": "Softly. Guests are eating." },
+        { "title": "Orchard Lane", "key": "D", "bpm": 100, "length": "3:10", "capo": 2 },
+        { "title": "A Table for Everyone", "key": "C", "bpm": 88, "length": "3:45" },
+        { "title": "Kitchen Light", "key": "A", "bpm": 96, "length": "2:58", "segue": true },
+        { "title": "Rosemary and Rain", "key": "E", "bpm": 84, "length": "4:05", "tuning": "DADGAD" }
+      ]
+    },
+    {
+      "name": "First dance",
+      "songs": [
+        { "title": "Where the Two Rivers Meet", "key": "F", "bpm": 72, "length": "4:15", "note": "Ines and Tomas walk out on the second chorus" }
+      ]
+    },
+    {
+      "name": "Dancefloor",
+      "break": 15,
+      "songs": [
+        { "title": "Bring the Whole Town", "key": "D", "bpm": 128, "length": "3:20", "segue": true },
+        { "title": "Barn Door Boogie", "key": "A", "bpm": 136, "length": "2:50" },
+        { "title": "Sunday Best", "key": "G", "bpm": 120, "length": "3:25" },
+        { "title": "Dance Like Your Aunt Is Watching", "key": "C", "bpm": 132, "length": "3:15", "note": "Call the circle dance" },
+        { "title": "Brass Band Heart", "key": "E", "bpm": 140, "length": "3:40", "change": "Trumpet on" },
+        { "title": "Last Train to the Party", "key": "B", "bpm": 144, "length": "3:05" }
+      ]
+    },
+    {
+      "name": "Late night",
+      "songs": [
+        { "title": "Everybody Up", "key": "A", "bpm": 138, "length": "3:30", "segue": true },
+        { "title": "Dust on the Dancefloor", "key": "D", "bpm": 126, "length": "3:12" },
+        { "title": "Hold Your Partner", "key": "G", "bpm": 130, "length": "3:00" },
+        { "title": "Goodnight, Wren Hall", "key": "C", "bpm": 76, "length": "4:20", "note": "Everyone in a circle. Lights low." }
+      ]
+    }
+  ]
+}
